@@ -1,1 +1,349 @@
-<h1>Hi</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laguna Studios — Work Management & Product Development</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fog:#DCDCDD;
+    --stone:#C5C3C6;
+    --charcoal:#46494C;
+    --slate:#4C5C68;
+    --lagoon:#1985A1;
+    --paper:#F4F4F3;
+    --lagoon-dim: rgba(25,133,161,0.10);
+    --lagoon-line: rgba(25,133,161,0.4);
+    --hair: rgba(70,73,76,0.14);
+    --hair-strong: rgba(70,73,76,0.24);
+    --max-w: 1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--charcoal);
+    font-family:'Inter', sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:600;
+    letter-spacing:-0.02em;
+    color:var(--charcoal);
+  }
+  .mono{
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:0.02em;
+  }
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 32px;}
+  ::selection{background:var(--lagoon); color:#fff;}
+
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--lagoon);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(244,244,243,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--hair);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:20px 32px; max-width:var(--max-w); margin:0 auto;
+  }
+  .logo{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:600; font-size:19px;
+    color:var(--charcoal);
+  }
+  .logo-mark{width:22px; height:22px; flex-shrink:0;}
+  .nav-links{display:flex; gap:36px; font-size:14.5px; color:var(--slate);}
+  .nav-links a{transition:color .15s ease;}
+  .nav-links a:hover{color:var(--charcoal);}
+  .nav-cta{
+    font-size:14px; padding:10px 20px;
+    border:1px solid var(--lagoon-line);
+    border-radius:3px;
+    color:var(--charcoal);
+    transition: background .18s ease, border-color .18s ease;
+    white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--lagoon-dim); border-color:var(--lagoon);}
+  @media (max-width:760px){ .nav-links{display:none;} }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    padding:120px 32px 100px;
+    background:
+      linear-gradient(100deg, rgba(244,244,243,0.94) 0%, rgba(244,244,243,0.82) 38%, rgba(244,244,243,0.42) 72%, rgba(244,244,243,0.18) 100%),
+      url('baltic-beach.png');
+    background-size:cover;
+    background-position:center 65%;
+  }
+  .hero-inner{max-width:var(--max-w); margin:0 auto; position:relative; z-index:2;}
+  .eyebrow{
+    font-size:13px; color:var(--lagoon);
+    text-transform:uppercase; letter-spacing:0.12em;
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:28px;
+  }
+  .eyebrow::before{content:''; width:28px; height:1px; background:var(--lagoon);}
+  .hero h1{font-size:clamp(38px, 6vw, 68px); line-height:1.04; max-width:820px;}
+  .hero h1 .accent{color:var(--lagoon);}
+  .hero p.lede{margin-top:26px; font-size:18px; color:var(--slate); max-width:560px; line-height:1.6;}
+  .hero-actions{margin-top:44px; display:flex; align-items:center; gap:24px; flex-wrap:wrap;}
+  .btn-primary{
+    background:var(--lagoon); color:#fff; font-weight:600; font-size:15px;
+    padding:14px 28px; border-radius:3px;
+    transition:transform .15s ease, box-shadow .15s ease;
+    display:inline-block;
+  }
+  .btn-primary:hover{transform:translateY(-1px); box-shadow:0 8px 24px rgba(25,133,161,0.25);}
+  .btn-ghost{font-size:15px; color:var(--charcoal); border-bottom:1px solid var(--lagoon-line); padding-bottom:2px;}
+
+  .tideline{position:absolute; left:0; right:0; bottom:0; height:180px; z-index:1; pointer-events:none;}
+  .tideline svg{width:100%; height:100%; display:block;}
+  .tide-path{fill:none; stroke:var(--lagoon); stroke-width:1.4; opacity:0.35;}
+
+  .stack-strip{
+    margin-top:64px; padding-top:32px; border-top:1px solid var(--hair);
+    display:flex; flex-wrap:wrap; gap:14px 28px; font-size:13px; color:var(--slate);
+  }
+  .stack-strip span{
+    font-family:'IBM Plex Mono', monospace; padding:5px 10px;
+    border:1px solid var(--hair-strong); border-radius:3px;
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:100px 32px;}
+  .section-head{max-width:640px; margin-bottom:64px;}
+  .section-tag{
+    font-size:13px; color:var(--lagoon); text-transform:uppercase; letter-spacing:0.12em;
+    margin-bottom:16px; font-family:'IBM Plex Mono', monospace;
+  }
+  .section-head h2{font-size:clamp(28px,4vw,38px); line-height:1.15;}
+  .section-head p{color:var(--slate); margin-top:16px; font-size:16px;}
+
+  /* ---------- SERVICES ---------- */
+  .services{background:#fff;}
+  .service-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--hair); border:1px solid var(--hair); border-radius:6px; overflow:hidden;
+  }
+  .service-card{background:#fff; padding:40px 32px; transition:background .2s ease;}
+  .service-card:hover{background:var(--paper);}
+  .service-num{font-family:'IBM Plex Mono', monospace; font-size:13px; color:var(--lagoon); margin-bottom:24px; display:block;}
+  .service-card h3{font-size:21px; margin-bottom:14px;}
+  .service-card p{color:var(--slate); font-size:15px; line-height:1.6;}
+  .service-tags{margin-top:22px; display:flex; flex-wrap:wrap; gap:8px;}
+  .service-tags span{
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--slate);
+    border:1px solid var(--hair-strong); padding:3px 8px; border-radius:3px;
+  }
+  @media (max-width:900px){ .service-grid{grid-template-columns:1fr;} }
+
+  /* ---------- PROCESS ---------- */
+  .process-list{display:flex; flex-direction:column;}
+  .process-row{
+    display:grid; grid-template-columns:70px 1fr 1fr; gap:24px; padding:32px 0;
+    border-top:1px solid var(--hair); align-items:start;
+  }
+  .process-row:last-child{border-bottom:1px solid var(--hair);}
+  .process-num{font-family:'IBM Plex Mono', monospace; font-size:14px; color:var(--lagoon);}
+  .process-row h3{font-size:20px;}
+  .process-row p{color:var(--slate); font-size:15px; line-height:1.6;}
+  @media (max-width:760px){ .process-row{grid-template-columns:1fr; gap:8px;} }
+
+  /* ---------- WORK ---------- */
+  .work{background:#fff;}
+  .work-note{
+    max-width:640px; margin-bottom:48px; font-size:14px; color:var(--slate);
+    padding:16px 18px; border-left:2px solid var(--lagoon);
+    background:var(--lagoon-dim); border-radius:0 4px 4px 0;
+  }
+  .work-note strong{color:var(--charcoal);}
+  .work-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .work-card{border:1px solid var(--hair-strong); border-radius:6px; padding:32px 28px; background:var(--paper);}
+  .work-card .tag{font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--lagoon); margin-bottom:16px; display:block;}
+  .work-card h3{font-size:19px; margin-bottom:12px;}
+  .work-card p{color:var(--slate); font-size:14.5px; margin-bottom:20px;}
+  .work-metric{font-size:28px; font-weight:600; font-family:'Space Grotesk',sans-serif; color:var(--charcoal);}
+  .work-metric span{font-size:13px; color:var(--slate); font-family:'Inter',sans-serif; font-weight:400; display:block; margin-top:4px;}
+  @media (max-width:900px){ .work-grid{grid-template-columns:1fr;} }
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid; grid-template-columns:1fr; max-width:640px;}
+  .about-grid p{color:var(--slate); font-size:16px; line-height:1.7; margin-bottom:18px;}
+  .stat-row{display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:8px;}
+  .stat{padding-top:20px; border-top:1px solid var(--hair-strong);}
+  .stat b{font-family:'Space Grotesk',sans-serif; font-size:30px; display:block; color:var(--lagoon);}
+  .stat span{font-size:13px; color:var(--slate);}
+  @media (max-width:840px){ .about-grid{grid-template-columns:1fr; gap:32px;} }
+
+  /* ---------- CTA ---------- */
+  .cta{background:linear-gradient(180deg,#fff 0%, var(--fog) 100%); text-align:center;}
+  .cta h2{font-size:clamp(30px,5vw,46px); max-width:680px; margin:0 auto 20px;}
+  .cta p{color:var(--slate); max-width:480px; margin:0 auto 40px; font-size:16px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{border-top:1px solid var(--hair); padding:48px 32px 40px; background:var(--paper);}
+  .footer-inner{max-width:var(--max-w); margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;}
+  .footer-inner .logo{font-size:16px;}
+  .footer-links{display:flex; gap:28px; font-size:14px; color:var(--slate);}
+  .footer-links a:hover{color:var(--charcoal);}
+  .footer-meta{font-size:13px; color:var(--slate);}
+
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none">
+        <path d="M2 17c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2" stroke="#1985A1" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M2 12c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2" stroke="#4C5C68" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      Laguna Studios
+    </div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+    </div>
+    <a href="#contact" class="nav-cta">Start a project</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Work Management &amp; Product Development</div>
+    <h1>We guide how your<br>team works, then <span class="accent">build the tools</span><br>to run it.</h1>
+    <p class="lede">Laguna Studios helps businesses streamline how they actually run, then builds the web and app products that make it stick. Work management consulting and custom development, from the same team.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Start a project</a>
+      <a href="#work" class="btn-ghost">See our work</a>
+    </div>
+    <div class="stack-strip">
+      <span>Asana</span><span>Monday.com</span><span>React</span><span>Node.js</span><span>AWS</span><span>Next.js</span>
+    </div>
+  </div>
+  <div class="tideline">
+    <svg viewBox="0 0 1200 180" preserveAspectRatio="none">
+      <path class="tide-path" d="M0,110 C150,80 250,140 400,100 C550,60 650,130 800,90 C950,50 1050,120 1200,85" />
+      <path class="tide-path" d="M0,150 C160,125 260,165 420,140 C580,115 680,160 840,135 C980,112 1080,155 1200,132" style="opacity:0.2" />
+    </svg>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag">// services</div>
+      <h2>Three ways to work with us</h2>
+      <p>Pick the depth of engagement that matches where you're at, not a fixed package.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <span class="service-num">01</span>
+        <h3>Work Management Consulting</h3>
+        <p>We audit how work actually moves through your business, then set up the systems to match: Asana, Monday.com, or whatever fits, configured properly instead of half-adopted.</p>
+        <div class="service-tags"><span>Process audit</span><span>Asana / Monday.com</span><span>Rollout &amp; training</span></div>
+      </div>
+      <div class="service-card">
+        <span class="service-num">02</span>
+        <h3>Web Development</h3>
+        <p>Marketing sites, client portals, and internal tools built to load fast and stay easy to update.</p>
+        <div class="service-tags"><span>Marketing sites</span><span>Portals</span><span>CMS builds</span></div>
+      </div>
+      <div class="service-card">
+        <span class="service-num">03</span>
+        <h3>App Development</h3>
+        <p>Custom web and mobile apps that replace the spreadsheets and workarounds your team has been patching together. Built to fit how you actually operate, not the other way round.</p>
+        <div class="service-tags"><span>Web apps</span><span>Mobile</span><span>Integrations</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag">// work</div>
+      <h2>Selected work</h2>
+    </div>
+    <div class="work-note"><strong>Placeholder content.</strong> Swap these three for real client case studies once you've got the first ones signed off to publish. Keep any metric you can actually stand behind.</div>
+    <div class="work-grid">
+      <div class="work-card">
+        <span class="tag">Work management</span>
+        <h3>Steffen Druck</h3>
+        <p>Rebuilt a multi-team workflow in Monday.com from scratch, replacing three disconnected spreadsheets.</p>
+        <div class="work-metric">[X]%<span>fewer missed handoffs</span></div>
+      </div>
+      <div class="work-card">
+        <span class="tag">Web development</span>
+        <h3>Client name here</h3>
+        <p>Designed and built a new marketing site and client portal on a single, easy-to-update stack.</p>
+        <div class="work-metric">[X]%<span>reduction in load time</span></div>
+      </div>
+      <div class="work-card">
+        <span class="tag">App development</span>
+        <h3>Client name here</h3>
+        <p>Built a custom internal app to replace a manual booking process run entirely on spreadsheets.</p>
+        <div class="work-metric">[X] hrs<span>saved per week</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="section-tag">// about</div>
+      <h2>A small studio, big impact</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>Laguna Studios stays small on purpose. A lean team means less overhead, fewer handoffs, and no padding a project out to justify a bigger invoice.</p>
+        <p>We move fast, and if something's outside our depth, we're not too proud to admit it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Got an issue that needs fixing?</h2>
+    <p>Tell us what you're trying to build. We'll tell you honestly if we're the right fit.</p>
+    <a href="mailto:hello@lagunastudios.co" class="btn-primary">hello@lagunastudios.co</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="logo">Laguna Studios</div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="footer-meta">© 2026 Laguna Studios</div>
+  </div>
+</footer>
+
+</body>
+</html>
