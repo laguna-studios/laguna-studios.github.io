@@ -154,8 +154,9 @@
   .checks svg{width:20px; height:20px; margin-top:2px; color:var(--lagoon);}
   .checks b{display:block; font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:600; margin-bottom:4px;}
   .checks span{color:var(--slate); font-size:15px; line-height:1.6;}
-  .wf-shot{display:block; width:100%; max-width:400px; height:auto; margin-top:36px; border-radius:10px; box-shadow:0 18px 44px rgba(70,73,76,0.12);}
-  @media (max-width:900px){ .split{grid-template-columns:1fr; gap:36px;} }
+  .wf-shot{display:block; width:100%; max-width:400px; height:auto; margin:0 0 0 auto; border-radius:10px; box-shadow:0 18px 44px rgba(70,73,76,0.12);}
+  #workflows .head{margin-bottom:28px;}
+  @media (max-width:900px){ .split{grid-template-columns:1fr; gap:36px;} .wf-shot{margin:0 auto;} }
 </style>
 <section class="band" id="freigaben">
   <div class="wrap split">
@@ -174,17 +175,19 @@
 
 <section class="band white" id="workflows">
   <div class="wrap split">
+    <div>
     <div class="head">
       <div class="tag">// Automatisierung</div>
       <h2>Freigabe-Workflows, die von selbst laufen</h2>
       <p>Statt jedem Entwurf hinterherzutelefonieren, legen wir einmal fest, wer wann prüft. PageProof kümmert sich um den Rest.</p>
-      <img class="wf-shot" src="pageproof-workflow.jpg" alt="PageProof Workflow mit Prüfschritten für Marketing-Team und finale Freigabe" width="982" height="1475" loading="lazy">
     </div>
     <ul class="checks">
       <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Workflow-Vorlagen</b><span>Wiederkehrende Abläufe als Vorlage speichern, etwa für Anzeigen, Verpackungen oder Social-Media-Posts.</span></div></li>
       <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Mehrstufige Freigaben</b><span>Prüfschritte nacheinander oder parallel, damit die richtigen Personen zur richtigen Zeit dran sind.</span></div></li>
       <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Erinnerungen und Fristen</b><span>Freigebende werden automatisch benachrichtigt, und alle sehen auf einen Blick, wo ein Entwurf gerade steht.</span></div></li>
     </ul>
+    </div>
+    <img class="wf-shot" src="pageproof-workflow.jpg" alt="PageProof Workflow mit Prüfschritten für Marketing-Team und finale Freigabe" width="982" height="1475" loading="lazy">
   </div>
 </section>
 
