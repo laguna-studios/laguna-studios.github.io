@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PageProof Partnerschaft – Laguna Studios</title>
+<meta name="claude:search" content="Deutschsprachige Landingpage von Laguna Studios als zertifizierter PageProof Silver Partner. Sie zeigt das Partner-Logo ganz oben, für wen PageProof passt, wie Freigaben und automatisierte Workflows funktionieren, wie Laguna bei der Einführung hilft, häufige Fragen und einen kostenlosen Workflow-Check. Gleicher Header, Footer und Stil wie lagunastudios.de.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fog:#DCDCDD; --stone:#C5C3C6; --charcoal:#46494C; --slate:#4C5C68; --lagoon:#1985A1; --paper:#F4F4F3;
+    --lagoon-dim:rgba(25,133,161,0.10); --lagoon-line:rgba(25,133,161,0.4);
+    --hair:rgba(70,73,76,0.14); --hair-strong:rgba(70,73,76,0.24); --max-w:1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0; min-width:0;}
+  html{scroll-behavior:smooth; scroll-padding-top:80px;}
+  body{background:var(--paper); color:var(--charcoal); font-family:'Inter',sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; overflow-x:clip;}
+  h1,h2,h3{font-family:'Space Grotesk',sans-serif; font-weight:600; letter-spacing:-0.02em; color:var(--charcoal);}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:var(--max-w); margin:0 auto; padding:0 32px;}
+  ::selection{background:var(--lagoon); color:#fff;}
+  a:focus-visible, button:focus-visible, summary:focus-visible{outline:2px solid var(--lagoon); outline-offset:3px; border-radius:2px;}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important; transition:none!important;} html{scroll-behavior:auto;}}
+</style>
+</head>
+<body id="top">
+
+<style>
+  header{position:sticky; top:0; z-index:50; background:rgba(244,244,243,0.86); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--hair);}
+  nav{display:flex; align-items:center; justify-content:space-between; padding:20px 32px; max-width:var(--max-w); margin:0 auto;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:19px; color:var(--charcoal);}
+  .logo-mark{width:22px; height:22px; flex-shrink:0;}
+  .nav-links{display:flex; gap:36px; font-size:14.5px; color:var(--slate);}
+  .nav-links a{transition:color .15s ease;}
+  .nav-links a:hover, .nav-links a[aria-current]{color:var(--charcoal);}
+  .nav-cta{font-size:14px; padding:10px 20px; border:1px solid var(--lagoon-line); border-radius:3px; color:var(--charcoal); transition:background .18s ease, border-color .18s ease; white-space:nowrap;}
+  .nav-cta:hover{background:var(--lagoon-dim); border-color:var(--lagoon);}
+  @media (max-width:760px){ .nav-links{display:none;} }
+</style>
+<header>
+  <nav>
+    <a class="logo" href="https://lagunastudios.de" aria-label="Zur Laguna Studios Startseite">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none">
+        <path d="M2 17c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2" stroke="#1985A1" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M2 12c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2" stroke="#4C5C68" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      Laguna Studios
+    </a>
+    <div class="nav-links">
+      <a href="https://lagunastudios.de/#services">Services</a>
+      <a href="https://lagunastudios.de/#work">Projekte</a>
+      <a href="https://lagunastudios.de/#about">Über uns</a>
+      <a href="#top" aria-current="page">PageProof</a>
+    </div>
+    <a href="#kontakt" class="nav-cta">Projektanfrage</a>
+  </nav>
+</header>
+
+<style>
+  .hero{padding:72px 32px 96px; position:relative; overflow:hidden;}
+  .hero-grid{max-width:var(--max-w); margin:0 auto; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:56px; align-items:center;}
+  .badge{display:block; height:56px; width:auto; margin-bottom:28px;}
+  .eyebrow{font-size:13px; color:var(--lagoon); text-transform:uppercase; letter-spacing:0.12em; display:flex; align-items:center; gap:10px; margin-bottom:22px;}
+  .eyebrow::before{content:''; width:28px; height:1px; background:var(--lagoon);}
+  .hero h1{font-size:clamp(34px,5vw,56px); line-height:1.06;}
+  .hero h1 .accent{color:var(--lagoon);}
+  .lede{margin-top:24px; font-size:18px; color:var(--slate); max-width:540px; line-height:1.6;}
+  .actions{margin-top:36px; display:flex; align-items:center; gap:24px; flex-wrap:wrap;}
+  .btn-primary{background:var(--lagoon); color:#fff; font-weight:600; font-size:15px; padding:14px 28px; border-radius:3px; display:inline-block; transition:transform .15s ease, box-shadow .15s ease;}
+  .btn-primary:hover{transform:translateY(-1px); box-shadow:0 8px 24px rgba(25,133,161,0.25);}
+  .btn-ghost{font-size:15px; color:var(--charcoal); border-bottom:1px solid var(--lagoon-line); padding-bottom:2px;}
+  .fine{margin-top:16px; font-size:13px; color:var(--slate);}
+  /* proof mock-up */
+  .mock{background:#fff; border:1px solid var(--hair-strong); border-radius:10px; box-shadow:0 24px 60px rgba(70,73,76,0.14); overflow:hidden;}
+  .mock-bar{display:flex; align-items:center; gap:8px; padding:12px 16px; border-bottom:1px solid var(--hair); font-size:13px; color:var(--slate);}
+  .mock-bar i{width:9px; height:9px; border-radius:50%; background:var(--stone); display:block;}
+  .mock-bar b{margin-left:10px; color:var(--charcoal); font-weight:600;}
+  .mock-bar span{margin-left:auto; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--lagoon);}
+  .mock-body{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);}
+  .canvas{position:relative; background:var(--fog); padding:22px; min-height:300px;}
+  .art{background:#fff; border-radius:4px; height:100%; min-height:256px; padding:20px; display:flex; flex-direction:column; gap:10px;}
+  .art .ph{background:linear-gradient(135deg,#1985A1,#4C5C68); border-radius:3px; height:96px;}
+  .art .ln{height:9px; border-radius:2px; background:var(--fog);}
+  .art .ln.w8{width:80%} .art .ln.w6{width:60%} .art .ln.h{height:16px; width:70%; background:var(--stone);}
+  .pin{position:absolute; width:26px; height:26px; border-radius:50% 50% 50% 4px; background:var(--lagoon); color:#fff; font-size:12px; font-weight:600; display:grid; place-items:center; box-shadow:0 4px 10px rgba(25,133,161,0.35);}
+  .side{padding:16px; border-left:1px solid var(--hair); display:flex; flex-direction:column; gap:12px; font-size:13px;}
+  .cmt{border:1px solid var(--hair); border-radius:6px; padding:10px 12px;}
+  .cmt b{display:block; font-size:12.5px; margin-bottom:3px;}
+  .cmt p{color:var(--slate); line-height:1.45;}
+  .ok{margin-top:auto; background:var(--lagoon-dim); color:var(--lagoon); border:1px solid var(--lagoon-line); border-radius:4px; padding:9px; text-align:center; font-weight:600;}
+  .mock-note{margin-top:12px; font-size:12.5px; color:var(--slate); text-align:right;}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr; gap:44px;} .hero{padding-top:48px;} }
+  @media (max-width:480px){ .mock-body{grid-template-columns:1fr;} .side{border-left:0; border-top:1px solid var(--hair);} }
+</style>
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <img class="badge" src="/pageproof-silver-partner.png" alt="PageProof Partner Silver" width="224" height="56">
+      <div class="eyebrow">Zertifizierter PageProof Partner</div>
+      <h1>Freigaben ohne <span class="accent">E-Mail-Chaos</span>. Ein klarer Prozess für Ihr ganzes Team.</h1>
+      <p class="lede">Laguna Studios führt PageProof in Ihrem Unternehmen ein: Wir richten die Online-Proofing-Plattform passend zu Ihren Abläufen ein, holen Kund:innen und Freigebende an Bord und schulen Ihr Team. Beratung, Einrichtung und Support aus einer Hand.</p>
+      <div class="actions">
+        <a class="btn-primary" href="mailto:hello@lagunastudios.de?subject=Kostenloser%20PageProof%20Workflow-Check">Kostenlosen Workflow-Check anfordern</a>
+        <a class="btn-ghost" href="#ablauf">So arbeiten wir</a>
+      </div>
+      <p class="fine">Unverbindlich und kostenlos, online in rund 30 Minuten.</p>
+    </div>
+    <div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-bar"><i></i><i></i><i></i><b>Kampagne Frühjahr – Plakat</b><span>Version 3</span></div>
+        <div class="mock-body">
+          <div class="canvas">
+            <div class="art"><div class="ph"></div><div class="ln h"></div><div class="ln w8"></div><div class="ln w6"></div><div class="ln w8"></div></div>
+            <div class="pin" style="top:46px; left:66%">1</div>
+            <div class="pin" style="top:150px; left:30%">2</div>
+          </div>
+          <div class="side">
+            <div class="cmt"><b>1 · Marketing</b><p>Bild bitte etwas heller.</p></div>
+            <div class="cmt"><b>2 · Kundin</b><p>Headline passt, Logo größer?</p></div>
+            <div class="ok">✓ Freigeben</div>
+          </div>
+        </div>
+      </div>
+      <p class="mock-note">Vereinfachte Darstellung</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  section.band{padding:100px 32px;}
+  .head{max-width:640px; margin-bottom:56px;}
+  .tag{font-size:13px; color:var(--lagoon); text-transform:uppercase; letter-spacing:0.12em; margin-bottom:16px; font-family:'IBM Plex Mono',monospace;}
+  .head h2{font-size:clamp(28px,4vw,38px); line-height:1.15;}
+  .head p{color:var(--slate); margin-top:16px; font-size:16px;}
+  .white{background:#fff;}
+  .grid3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; background:var(--hair); border:1px solid var(--hair); border-radius:6px; overflow:hidden;}
+  .card{background:#fff; padding:40px 32px; transition:background .2s ease;}
+  .card:hover{background:var(--paper);}
+  .card h3{font-size:21px; margin-bottom:14px;}
+  .card p{color:var(--slate); font-size:15px; line-height:1.6;}
+  .after{margin-top:40px;}
+  @media (max-width:900px){ .grid3{grid-template-columns:1fr;} }
+</style>
+<section class="band white" id="fuer-wen">
+  <div class="wrap">
+    <div class="head">
+      <div class="tag">// Für wen</div>
+      <h2>Online-Proofing für Teams, die viel freigeben</h2>
+      <p>Überall dort, wo Entwürfe zwischen mehreren Beteiligten hin und her gehen, bringt PageProof Ordnung in Feedback und Freigaben.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>Marketing-Teams</h3><p>Kampagnen, Anzeigen, Broschüren und Social-Media-Inhalte schneller durch die Abstimmung bringen, mit allen Kommentaren an einem Ort.</p></div>
+      <div class="card"><h3>Kreativ- und Werbeagenturen</h3><p>Kund:innen geben direkt am Entwurf Feedback, statt per E-Mail mit Screenshots. Jede Version und jede Entscheidung bleibt nachvollziehbar.</p></div>
+      <div class="card"><h3>Inhouse-Brand-Teams</h3><p>Rechtliche Prüfung, Produktmanagement und Geschäftsführung in einem festen Ablauf einbinden, damit nichts ohne Freigabe rausgeht.</p></div>
+    </div>
+    <div class="after"><a class="btn-primary" href="#kontakt">Freigabeprozess verbessern</a></div>
+  </div>
+</section>
+
+<style>
+  .split{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:64px; align-items:start;}
+  .split .head{margin-bottom:0;}
+  .checks{list-style:none; display:grid; gap:0;}
+  .checks li{padding:22px 0; border-top:1px solid var(--hair); display:grid; grid-template-columns:28px minmax(0,1fr); gap:14px;}
+  .checks li:last-child{border-bottom:1px solid var(--hair);}
+  .checks svg{width:20px; height:20px; margin-top:2px; color:var(--lagoon);}
+  .checks b{display:block; font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:600; margin-bottom:4px;}
+  .checks span{color:var(--slate); font-size:15px; line-height:1.6;}
+  @media (max-width:900px){ .split{grid-template-columns:1fr; gap:36px;} }
+</style>
+<section class="band" id="freigaben">
+  <div class="wrap split">
+    <div class="head">
+      <div class="tag">// Einfache Freigaben</div>
+      <h2>Feedback geben, ohne erst Software zu installieren</h2>
+      <p>Wer prüfen soll, öffnet den Entwurf im Browser und kommentiert direkt dort. Das macht es leicht, auch externe Kund:innen und Kolleg:innen einzubinden, die selten mit Freigaben zu tun haben.</p>
+    </div>
+    <ul class="checks">
+      <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Alles im Browser</b><span>Keine App, kein Download. Freigebende bekommen einen Link und können sofort loslegen.</span></div></li>
+      <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Viele Dateiformate</b><span>Von PDFs und Bildern über Videos und Audio bis zu Websites und HTML5-Bannern.</span></div></li>
+      <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Kommentare direkt am Entwurf</b><span>Feedback sitzt genau an der Stelle, um die es geht, und neue Versionen lassen sich mit der vorherigen vergleichen.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band white" id="workflows">
+  <div class="wrap split">
+    <div class="head">
+      <div class="tag">// Automatisierung</div>
+      <h2>Freigabe-Workflows, die von selbst laufen</h2>
+      <p>Statt jedem Entwurf hinterherzutelefonieren, legen wir einmal fest, wer wann prüft. PageProof kümmert sich um den Rest.</p>
+    </div>
+    <ul class="checks">
+      <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Workflow-Vorlagen</b><span>Wiederkehrende Abläufe als Vorlage speichern, etwa für Anzeigen, Verpackungen oder Social-Media-Posts.</span></div></li>
+      <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Mehrstufige Freigaben</b><span>Prüfschritte nacheinander oder parallel, damit die richtigen Personen zur richtigen Zeit dran sind.</span></div></li>
+      <li><svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Erinnerungen und Fristen</b><span>Freigebende werden automatisch benachrichtigt, und alle sehen auf einen Blick, wo ein Entwurf gerade steht.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+  .steps{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px;}
+  .step{border:1px solid var(--hair-strong); border-radius:6px; padding:32px 26px; background:#fff;}
+  .step .n{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--lagoon); display:block; margin-bottom:20px;}
+  .step h3{font-size:19px; margin-bottom:10px;}
+  .step p{color:var(--slate); font-size:14.5px; line-height:1.6;}
+  @media (max-width:1000px){ .steps{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  @media (max-width:600px){ .steps{grid-template-columns:1fr;} }
+</style>
+<section class="band" id="ablauf">
+  <div class="wrap">
+    <div class="head">
+      <div class="tag">// Warum mit uns</div>
+      <h2>PageProof einführen mit einem zertifizierten Partner</h2>
+      <p>Ein gutes Tool allein reicht nicht. Damit PageProof im Alltag wirklich genutzt wird, begleiten wir Sie von der Planung bis lange nach dem Start.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h3>Workflow-Strategie</h3><p>Wir schauen uns an, wie Freigaben heute laufen, und planen gemeinsam den passenden Ablauf.</p></div>
+      <div class="step"><span class="n">02</span><h3>Einrichtung</h3><p>Wir richten PageProof ein, mit Teams, Rollen, Vorlagen und Workflows für Ihre Projekte.</p></div>
+      <div class="step"><span class="n">03</span><h3>Schulung</h3><p>Kurze, praxisnahe Sessions für Ihr Team und, wenn gewünscht, auch für Ihre Kund:innen.</p></div>
+      <div class="step"><span class="n">04</span><h3>Laufender Support</h3><p>Fragen, neue Projekte oder Anpassungen: Wir bleiben Ihr Ansprechpartner auf Deutsch.</p></div>
+    </div>
+    <div class="after"><a class="btn-primary" href="#kontakt">Mit uns sprechen</a></div>
+  </div>
+</section>
+
+<style>
+  .faq{max-width:780px;}
+  .faq details{border-top:1px solid var(--hair);}
+  .faq details:last-child{border-bottom:1px solid var(--hair);}
+  .faq summary{cursor:pointer; list-style:none; padding:24px 40px 24px 0; position:relative; font-family:'Space Grotesk',sans-serif; font-size:19px; font-weight:600;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:'+'; position:absolute; right:4px; top:20px; font-size:24px; color:var(--lagoon); font-weight:400;}
+  .faq details[open] summary::after{content:'–';}
+  .faq p{color:var(--slate); font-size:15.5px; line-height:1.65; padding:0 0 24px; max-width:680px;}
+</style>
+<section class="band white" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <div class="tag">// FAQ</div>
+      <h2>Häufige Fragen</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Brauchen unsere Kund:innen eine eigene Lizenz?</summary><p>Nein. Externe Freigebende werden per Link eingeladen und prüfen im Browser, ohne eine kostenpflichtige Lizenz oder Software zu benötigen.</p></details>
+      <details><summary>Können wir PageProof über Laguna Studios beziehen?</summary><p>Ja. Als zertifizierter PageProof Partner beraten wir Sie zum passenden Paket und übernehmen auf Wunsch Einrichtung, Schulung und Support.</p></details>
+      <details><summary>Welche Dateien lassen sich prüfen?</summary><p>PageProof unterstützt unter anderem PDFs, Bilder, Videos, Audio, Websites und HTML5-Banner. Im Workflow-Check klären wir, ob alle Ihre Formate abgedeckt sind.</p></details>
+      <details><summary>Wie lange dauert die Einführung?</summary><p>Das hängt davon ab, wie viele Teams und Abläufe dazugehören. Nach dem Workflow-Check bekommen Sie eine klare Einschätzung zu Aufwand und Zeitplan.</p></details>
+      <details><summary>Wie sicher sind unsere Dateien?</summary><p>PageProof legt großen Wert auf Sicherheit und verschlüsselt Ihre Dateien. Fragen zu Datenschutz und DSGVO besprechen wir gern im Detail mit Ihnen.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cta{background:linear-gradient(180deg,#fff 0%, var(--fog) 100%); text-align:center; padding:100px 32px;}
+  .cta .badge{margin:0 auto 28px; height:44px;}
+  .cta h2{font-size:clamp(30px,5vw,46px); max-width:680px; margin:0 auto 20px; line-height:1.12;}
+  .cta p{color:var(--slate); max-width:520px; margin:0 auto 40px; font-size:16px;}
+  .cta .mail{display:block; margin-top:18px; font-size:14px; color:var(--slate);}
+</style>
+<section class="cta" id="kontakt">
+  <div class="wrap">
+    <img class="badge" src="/pageproof-silver-partner.png" alt="PageProof Partner Silver" width="176" height="44">
+    <h2>Schluss mit Freigaben per E-Mail?</h2>
+    <p>Im kostenlosen Workflow-Check schauen wir uns Ihren aktuellen Freigabeprozess an und sagen Ihnen ehrlich, ob und wie PageProof zu Ihnen passt.</p>
+    <a class="btn-primary" href="mailto:hello@lagunastudios.de?subject=Kostenloser%20PageProof%20Workflow-Check">Workflow-Check anfordern</a>
+    <span class="mail">oder schreiben Sie an hello@lagunastudios.de</span>
+  </div>
+</section>
+
+<style>
+  footer{border-top:1px solid var(--hair); padding:48px 32px 40px; background:var(--paper);}
+  .footer-inner{max-width:var(--max-w); margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;}
+  .footer-inner .logo{font-size:16px;}
+  .footer-links{display:flex; gap:28px; font-size:14px; color:var(--slate);}
+  .footer-links a:hover{color:var(--charcoal);}
+  .footer-meta{font-size:13px; color:var(--slate);}
+</style>
+<footer>
+  <div class="footer-inner">
+    <a class="logo" href="https://lagunastudios.de">Laguna Studios</a>
+    <div class="footer-links">
+      <a href="https://lagunastudios.de/#services">Services</a>
+      <a href="https://lagunastudios.de/#work">Projekte</a>
+      <a href="https://lagunastudios.de/#about">Über uns</a>
+    </div>
+    <div class="footer-meta">© 2026 Laguna Studios</div>
+  </div>
+</footer>
+
+</body>
+</html>
