@@ -86,13 +86,18 @@
   .hero{
     position:relative;
     overflow:hidden;
-    padding:120px 32px 100px;
+    padding:0 32px 100px;
+  }
+  .hero-photo{
+    margin:0 -32px;
+    padding:120px 32px 56px;
     background:
       linear-gradient(100deg, rgba(244,244,243,0.94) 0%, rgba(244,244,243,0.82) 38%, rgba(244,244,243,0.42) 72%, rgba(244,244,243,0.18) 100%),
       url('baltic-beach.jpg');
     background-size:cover;
     background-position:center 65%;
   }
+  .hero-rest{padding-top:18px;}
   .hero-inner{max-width:var(--max-w); margin:0 auto; position:relative; z-index:2;}
   .eyebrow{
     font-size:13px; color:var(--lagoon);
@@ -238,9 +243,13 @@
 </header>
 
 <section class="hero">
-  <div class="hero-inner">
-    <div class="eyebrow">Work Management &amp; Produktentwicklung</div>
-    <h1>Wir analysieren,<br>wie euer Team arbeitet und <span class="accent">bauen</span><br>dann die passenden Tools drumherum.</h1>
+  <div class="hero-photo">
+    <div class="hero-inner">
+      <div class="eyebrow">Work Management &amp; Produktentwicklung</div>
+      <h1>Wir analysieren,<br>wie euer Team arbeitet und <span class="accent">bauen</span><br>dann die passenden Tools drumherum.</h1>
+    </div>
+  </div>
+  <div class="hero-inner hero-rest">
     <p class="lede">Laguna Studios hilft Unternehmen, Arbeitsabläufe wirklich zu verstehen, und entwickelt anschließend Lösungen, die das nachhaltig abbilden. Beratung im Work Management und individuelle Softwareentwicklung aus einer Hand.</p>
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Projektanfrage</a>
