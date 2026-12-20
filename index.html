@@ -90,12 +90,17 @@
   }
   .hero-photo{
     margin:0 -32px;
-    padding:120px 32px 56px;
+    position:relative;
+    padding:120px 32px 96px;
     background:
       linear-gradient(100deg, rgba(244,244,243,0.94) 0%, rgba(244,244,243,0.82) 38%, rgba(244,244,243,0.42) 72%, rgba(244,244,243,0.18) 100%),
       url('baltic-beach.jpg');
     background-size:cover;
     background-position:center 65%;
+  }
+  .hero-photo::after{
+    content:''; position:absolute; left:0; right:0; bottom:-1px; height:64px; pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 64' preserveAspectRatio='none'%3E%3Cpath d='M0,30 C150,0 300,58 450,32 C600,6 750,56 900,30 C1020,10 1110,40 1200,26 L1200,64 L0,64 Z' fill='%23F4F4F3'/%3E%3C/svg%3E") no-repeat bottom/100% 100%;
   }
   .hero-rest{padding-top:18px;}
   .hero-inner{max-width:var(--max-w); margin:0 auto; position:relative; z-index:2;}
