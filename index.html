@@ -81,6 +81,24 @@
   }
   .nav-cta:hover{background:var(--lagoon-dim); border-color:var(--lagoon);}
   @media (max-width:760px){ .nav-links{display:none;} }
+  .menu-btn{display:none; width:44px; height:44px; padding:0; margin-left:10px; background:none; border:1px solid rgba(70,73,76,0.24); border-radius:3px; color:#46494C; cursor:pointer; place-items:center;}
+  .menu-btn span, .menu-btn span::before, .menu-btn span::after{display:block; width:18px; height:1.6px; background:currentColor; border-radius:2px; position:relative; transition:transform .2s ease, background .2s ease;}
+  .menu-btn span::before, .menu-btn span::after{content:''; position:absolute; left:0;}
+  .menu-btn span::before{top:-6px;} .menu-btn span::after{top:6px;}
+  header.open .menu-btn span{background:transparent;}
+  header.open .menu-btn span::before{transform:translateY(6px) rotate(45deg);}
+  header.open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg);}
+  @media (max-width:760px){
+    nav{position:relative; padding:14px 20px;}
+    .logo{margin-right:auto; white-space:nowrap;}
+    .nav-cta{font-size:13px; padding:9px 14px;}
+    .menu-btn{display:grid;}
+    header.open .nav-links{display:flex; flex-direction:column; gap:0; position:absolute; top:100%; left:0; right:0; background:#F4F4F3; border-bottom:1px solid rgba(70,73,76,0.14); box-shadow:0 12px 24px rgba(70,73,76,0.10); padding:4px 20px 12px;}
+    header.open .nav-links a{padding:14px 0; font-size:16px; color:#46494C; border-top:1px solid rgba(70,73,76,0.10);}
+    header.open .nav-links a:first-child{border-top:0;}
+  }
+  @media (max-width:420px){ .logo{font-size:17px; gap:8px;} .nav-cta{padding:8px 12px;} .menu-btn{margin-left:8px;} }
+  @media (max-width:340px){ .nav-cta{display:none;} }
 
   /* ---------- HERO ---------- */
   .hero{
@@ -237,13 +255,14 @@
       </svg>
       Laguna Studios
     </div>
-    <div class="nav-links">
+    <div class="nav-links" id="menu">
       <a href="#services">Services</a>
       <a href="#work">Projekte</a>
       <a href="#about">Über uns</a>
       <a href="/pageproof/">PageProof</a>
     </div>
     <a href="#contact" class="nav-cta">Projektanfrage</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span></button>
   </nav>
 </header>
 
@@ -372,5 +391,16 @@
   </div>
 </footer>
 
+<script>
+{
+  const h=document.querySelector('header'), b=h&&h.querySelector('.menu-btn');
+  if(b){
+    const set=o=>{h.classList.toggle('open',o); b.setAttribute('aria-expanded',o); b.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen');};
+    b.addEventListener('click',()=>set(!h.classList.contains('open')));
+    h.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>set(false)));
+    addEventListener('keydown',e=>{if(e.key==='Escape')set(false);});
+  }
+}
+</script>
 </body>
 </html>
