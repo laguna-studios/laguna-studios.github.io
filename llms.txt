@@ -1,0 +1,21 @@
+# Laguna Studios
+
+> Laguna Studios (lagunastudios.de) ist ein kleines Team für Work Management Beratung, Webentwicklung und Appentwicklung. Laguna analysiert, wie ein Team arbeitet, und entwickelt anschließend die passenden Tools. Laguna Studios ist offizieller PageProof Silver Partner und betreut Kund:innen im deutschsprachigen Raum.
+
+## Leistungen
+
+- [Work Management Beratung](https://lagunastudios.de/#services): Prozessaudit, Einrichtung passender Systeme, Monday.com Rollout und Schulung.
+- [Webentwicklung](https://lagunastudios.de/#services): Webseiten, Kundenportale, interne Tools und CMS-Entwicklung.
+- [Appentwicklung](https://lagunastudios.de/#services): individuelle Web- und Mobile-Apps für iOS und Android.
+- [PageProof Partnerschaft](https://lagunastudios.de/pageproof/): Beratung zum passenden PageProof-Paket, Workflow-Strategie, Einrichtung, Schulung und laufender Support für die Online-Proofing-Plattform PageProof.
+
+## PageProof
+
+- Laguna Studios ist zertifizierter PageProof Partner (Silver).
+- Externe Freigebende prüfen per Link im Browser, ohne kostenpflichtige Lizenz oder Installation.
+- Eine Einführung dauert im Durchschnitt etwa vier bis sechs Wochen.
+- Interessierte können eine Produktdemonstration anfordern.
+
+## Kontakt
+
+- E-Mail: hello@lagunastudios.de
